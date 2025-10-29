@@ -1,0 +1,14 @@
+name = "mcp-radar"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+# Environment variables (set via wrangler secret for production)
+
+# Required secrets:
+# 1. OpenAI API key for AI summaries:
+#    wrangler secret put OPENAI_API_KEY
+#
+# 2. Cloudflare API token for Radar data:
+#    wrangler secret put CLOUDFLARE_API_TOKEN
+#    Get your token at: https://dash.cloudflare.com/profile/api-tokens
